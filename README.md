@@ -30,6 +30,12 @@
   </a>
 </p>
 
+<p align="center">
+  <a href="https://github.com/pawfue" target="_blank">
+    <img src="https://u.cubeupload.com/RAAAAAA/ponytownw2idance4toy.gif" width="160">
+  </a>
+</p>
+
 <p align="center">$\color{#7092BF}{\text{old oc!}}$</p>
 
 <p align="center">
@@ -38,8 +44,3 @@
   </a>
 </p>
 
-<p align="center">
-  <a href="https://github.com/pawfue" target="_blank">
-    <img src="https://u.cubeupload.com/RAAAAAA/ponytownw2idance4toy.gif" width="160">
-  </a>
-</p>
