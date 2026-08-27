@@ -40,7 +40,7 @@
 
 <p align="center">
   <a href="https://github.com/pawfue" target="_blank">
-    <img src="https://u.cubeupload.com/RAAAAAA/ponytowndance416x.gif" width="200">
+    <img src="https://u.cubeupload.com/RAAAAAA/ponytowndance416xezg.gif" width="200">
   </a>
 </p>
 
